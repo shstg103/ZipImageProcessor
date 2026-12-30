@@ -1,11 +1,11 @@
 # ZipImageProcessor
 
 Android 向けのシンプルな画像処理アプリです。  
-ZIP ファイル内の **JPEG / WebP 画像を展開せずに一括処理**できます。
+ZIP ファイル内の画像を **JPEG / WebP に展開せず一括処理**できます。
 
 - 画像の一括リサイズ  
-- JPEG / WebP の変換  
-- ZIP のまま高速処理  
+- JPEG / WebP への変換  
+- ZIP のまま高速処理
 - 広告なし・無料
 
 ---
